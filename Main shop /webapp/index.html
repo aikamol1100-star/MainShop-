@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Modern Shop - Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-content">
+                <h1>🛍 Shop</h1>
+                <div class="cart-icon">
+                    <span id="cart-count">0</span>
+                    🛒
+                </div>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search products...">
+            </div>
+        </header>
+
+        <section class="categories">
+            <div class="category-chips">
+                <div class="chip active">All</div>
+                <div class="chip">Electronics</div>
+                <div class="chip">Clothing</div>
+                <div class="chip">Accessories</div>
+            </div>
+        </section>
+
+        <main id="catalog">
+            <div class="loader">⏳ Loading tools...</div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be loaded via JS -->
+            </div>
+        </main>
+
+        <div class="checkout-bar" id="checkout-bar">
+            <div class="total">Total: <span id="total-price">0</span> sum</div>
+            <button id="checkout-btn">Checkout 🚀</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
